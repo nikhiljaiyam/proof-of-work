@@ -1,0 +1,22 @@
+{
+  "cursor.cpp.disabledLanguages": ["rust"],
+  "[rust]": {
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": {
+      "other": false,
+      "comments": false,
+      "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "editor.inlayHints.enabled": "off",
+    "editor.hover.enabled": false
+  },
+  "rust-analyzer.diagnostics.enable": false,
+  "rust-analyzer.checkOnSave": false,
+  "rust-analyzer.completion.autoimport.enable": false,
+  "rust-analyzer.inlayHints.typeHints.enable": false,
+  "rust-analyzer.inlayHints.parameterHints.enable": false,
+  "rust-analyzer.inlayHints.chainingHints.enable": false,
+  "rust-analyzer.lens.enable": false
+}
